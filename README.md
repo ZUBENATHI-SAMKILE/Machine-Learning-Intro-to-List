@@ -27,5 +27,5 @@ The notebook is structured around 5 main questions that build practical programm
 - Writing **functions** with inputs and return values
 - ntroduction to **list comprehensions**
 
-### ✨ Acknowledgments
+###  Acknowledgments
 - Exercises are part of the **Intro to Programming** course by Kaggle Learn.  
